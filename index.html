@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="header-top">
+        <span class="logo">⚡</span>
+        <h1>Agent Marketplace</h1>
+      </div>
+      <p>Pick agents, run your task, get A→A output + usage bill + integration code</p>
+    </div>
+
+    <!-- Agent Selection -->
+    <div class="label">Available Agents — select up to 3</div>
+    <div class="agent-grid" id="agentGrid">
+      <!-- Rendered by JS -->
+      <div style="color:var(--text3);font-size:13px;padding:1rem">Loading agents...</div>
+    </div>
+
+    <!-- Selection Bar -->
+    <div class="sel-bar" id="selBar">
+      Select 1–3 agents to build your pipeline
+    </div>
+
+    <!-- Task Input -->
+    <div class="label">Your task</div>
+    <div class="task-wrap">
+      <textarea
+        id="taskInput"
+        placeholder="e.g. Build a fitness tracking app with weekly goal charts and streak tracking..."
+      ></textarea>
+    </div>
+
+    <!-- Error box -->
+    <div class="error-box" id="errorBox"></div>
+
+    <!-- Run Button -->
+    <button class="run-btn" id="runBtn" onclick="runPipeline()" disabled>
+      Run agents →
+    </button>
+
+    <!-- ── Pipeline Section ── -->
+    <div class="pipeline" id="pipeline">
+      <div class="divider"></div>
+      <div class="label" style="margin-top:1rem">Agent pipeline</div>
+      <div class="pipe-track" id="pipeTrack"></div>
+
+      <div class="label">Live log</div>
+      <div class="log-box" id="logBox"></div>
+    </div>
+
+    <!-- ── Output Section ── -->
+    <div class="output-section" id="outputSection">
+
+      <div class="divider"></div>
+      <div class="label">Agent outputs</div>
+      <div id="agentOutputs"></div>
+
+      <div class="divider"></div>
+      <div class="label">Usage bill</div>
+      <div class="bill-card" id="billCard"></div>
+
+      <div class="divider"></div>
+      <div class="label">Integration code</div>
+      <div class="code-wrap">
+        <div class="code-toolbar">
+          <span class="code-toolbar-title">node.js · copy & paste into your project</span>
+          <button class="copy-btn" id="copyBtn" onclick="copyCode()">Copy</button>
+        </div>
+        <div class="code-block" id="codeContent"></div>
+      </div>
+
+      <button class="reset-btn" onclick="resetAll()">↺ Reset and start over</button>
+    </div>
+
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

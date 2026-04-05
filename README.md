@@ -1,29 +1,123 @@
-# Agent Marketplace
+#  Agent Marketplace
 
-Multi-agent marketplace with A-to-A communication.
-Powered by Groq — completely free, no credit card needed.
+A multi-agent marketplace where AI agents communicate with each other (A-to-A) to solve tasks collaboratively in real time.
 
-## Setup (3 steps)
+This project demonstrates how multiple AI agents can interact, exchange information, and work together using API-based communication.
 
-### Step 1 — Install
-```
+---
+
+##  Overview
+
+The Agent Marketplace is designed to simulate a system where different AI agents act as independent entities and collaborate to complete tasks efficiently.
+
+It showcases:
+
+* Agent-to-Agent (A2A) communication
+* Real-time AI interactions
+* Scalable system design for multiple agents
+
+---
+
+##  Features
+
+* 🤖 Multi-agent communication (A-to-A)
+* ⚡ Fast AI responses using Groq API
+* 🔌 Easy setup and integration
+* 📦 Scalable architecture for adding new agents
+* 🌐 Local deployment support
+
+---
+
+##  Tech Stack
+
+* Node.js
+* JavaScript
+* Groq API
+* Express (if used)
+
+---
+
+##  Setup Guide (3 Steps)
+
+### 1️⃣ Install Dependencies
+
+```bash
 npm install
 ```
 
-### Step 2 — Get free Groq API key
-1. Go to console.groq.com
-2. Sign up (no credit card)
-3. Create API Key → copy it
+---
 
-### Step 3 — Add to .env
-Open .env and set:
-```
-GROQ_API_KEY=gsk_your_key_here
+### 2️⃣ Get Groq API Key
+
+1. Go to https://console.groq.com
+2. Sign up (free tier available)
+3. Generate an API key
+
+---
+
+### 3️⃣ Configure Environment
+
+Create a `.env` file in the root directory and add:
+
+```env
+GROQ_API_KEY=your_api_key_here
 ```
 
-### Run
-```
+---
+
+##  Run the Project
+
+```bash
 npm start
 ```
 
-Open http://localhost:3000
+Then open:
+
+```
+http://localhost:3000
+```
+
+---
+
+##  Project Structure
+
+```
+.
+├── src/
+├── routes/
+├── controllers/
+├── .env
+├── package.json
+└── README.md
+```
+
+---
+
+##  Use Case
+
+This project can be used to explore:
+
+* AI agent collaboration systems
+* Distributed AI architectures
+* Real-time decision-making models
+
+---
+
+##  Future Improvements
+
+* Add UI dashboard for agent interaction
+* Support multiple AI providers
+* Improve agent decision logic
+* Deploy to cloud (AWS / Vercel)
+
+---
+
+##  Author
+
+Ganesh
+
+---
+
+## ⭐ Show Your Support
+
+If you like this project, consider giving it a star ⭐ on GitHub!
